@@ -1,0 +1,5 @@
+{
+  "name": "Remote Malware Scanner",
+  "description": "A comprehensive directory scanner and file integrity monitor with AI-powered malware detection for remote websites via SFTP, using Google Sheets for data persistence.",
+  "requestFramePermissions": []
+}
